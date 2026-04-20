@@ -1,5 +1,6 @@
 package com.pluralsight;
 
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class FamousQuotes {
@@ -27,11 +28,11 @@ public class FamousQuotes {
                 keepRunning = false;
             } catch (IndexOutOfBoundsException e) {
                 System.err.println("You are entering a number less than 0 or greater than 10");
+            } catch (InputMismatchException e){
+                System.err.println("You did not put a number in");
             }
 
-
-
-        } while (!keepRunning);
+        } while (keepRunning);
     }
 
 }
